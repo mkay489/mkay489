@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Flipper One" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=0AA5FF&center=true&vCenter=true&width=560&lines=embedded+software+and+low+level+things;firmware+%7C+linux+%7C+flipper+one" alt="typing" />
 
 **embedded dev and firmware tinkerer**
