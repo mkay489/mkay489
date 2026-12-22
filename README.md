@@ -2,6 +2,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=0AA5FF&center=true&vCenter=true&width=560&lines=embedded+software+and+low+level+things;firmware+%7C+linux+%7C+flipper+one" alt="typing" />
 
+<img src="assets/flipper-one.gif" alt="pixel art Flipper One" width="240" />
+
 **embedded dev and firmware tinkerer**
 
 I work on firmware and low level things mostly around Flipper One.
